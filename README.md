@@ -160,13 +160,13 @@ This project is currently under development as part of the **NABARD Hackathon @ 
 **Team:** 404 Brain Found  
 **Institution:** RV College of Engineering, Bengaluru
 
-| Name | Primary Role 
-|------|--------------|------------------|
-| Jeevith R Chavan | **Project Lead & ML Engineer** 
-| Harish Sudhakar Matake | **Backend Developer** 
-| Jeevan R Chavan | **Frontend Developer** 
-| Abhishek Y S | **Data Engineer & Research** 
-| Shiva | **UI/UX & Presentation Lead** 
+| Name | Primary Role |
+|------|--------------|
+| Jeevith R Chavan | Project Lead & ML Engineer |
+| Harish Sudhakar Matake | Backend Developer |
+| Jeevan R Chavan | Frontend Developer |
+| Abhishek Y S | Data Engineer & Research |
+| Shiva | UI/UX & Presentation Lead |
 ---
 
 ## ⭐ Support
